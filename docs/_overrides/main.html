@@ -1,5 +1,11 @@
 {% extends "base.html" %}
 
+{% block extrahead %}
+  {{ super() }}
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3681026520506366"
+       crossorigin="anonymous"></script>
+{% endblock %}
+
 {% block outdated %}
   You are viewing documentation for an unreleased development version or an older release.
   <a href="{{ '../' ~ base_url }}">
